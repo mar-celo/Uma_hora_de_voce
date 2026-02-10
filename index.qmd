@@ -135,15 +135,26 @@ Minha trajetória:
 
 ---
 
-# Obrigado, time! 🎤 {background-color="#bdc3c7"}
+
 
 ## Vamos conversar? {incremental=false}
+
+::: {.columns}
+
+::: {.column width="50%"}
 
 -> Dados? 📊  
 -> Maratona? 🏃‍♂️  
 -> Safari? 🦁  
 -> Galo? 🐓  
+:::
 
+::: {.column width="50%"}
 **O espaço é de vocês.** 🎤  
 
 ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3NwbzB0b2Rwd3A0cndtNmY5dm04b2JqaWhwbmp5OWxxNTZ2dHQ0YiZscyZjbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/uWlpPGquhGZNFzY90z/giphy.gif)
+
+:::
+
+
+# Obrigado, time! 🎤 {background-color="#bdc3c7"}
