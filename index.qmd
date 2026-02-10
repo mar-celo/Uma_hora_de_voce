@@ -1,0 +1,128 @@
+---
+title: "Conhecendo o Time: Minha Jornada"
+author: "Estatístico & Maratonista"
+format: 
+  revealjs:
+    theme: sky
+    transition: slide
+    incremental: true
+    scrollable: true
+    logo: "https://www.r-project.org/logo/Rlogo.png"
+    footer: "Apresentação Pessoal - CGINF/COEST"
+---
+
+# Abertura (5 min) {background-color="#2c3e50"}
+
+## Quem sou eu?
+
+::::: columns
+::: {.column width="60%"}
+**De exatas por paixão!** 📊
+
+Minha trajetória:
+
+-   **PMMG:** Onde a disciplina começou.
+-   **INSS:** Lidando com grandes volumes.
+-   **CGINT:** Aprofundando na inteligência.
+-   **CGINF:** Onde a ciência de dados se tornou meu dia a dia.
+:::
+
+::: {.column width="40%"}
+![](img/Caricatura de atleta e cientista de dados.png){fig-align="center"}
+
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## Espaço Seguro
+
+> "Este é um momento para compartilhar, aprender e nos conectarmos além das planilhas."
+
+-   Breve introdução do anfitrião.
+-   Foco na agenda do dia.
+
+![](https://usagif.com/wp-content/uploads/gif-funny-work-21.gif)
+
+# Apresentação Profissional (20 min) {background-color="#e67e22"}
+
+## O que faço hoje na CGINF?
+
+Já passei por todas as frentes: - 🛠️ **Carga de dados** e Engenharia. - 📉 **SIC's** e Painéis dinâmicos. - 📑 **Relatórios reprodutíveis** (RMarkdown/Quarto). - 🧬 **Estudos Estratégicos**.
+
+> **Diferencial:** Vivo estudando programação, mas o **R** tem meu coração! 💙
+
+------------------------------------------------------------------------
+
+## Como eu trabalho?
+
+-   **Ferramentas:** Uso o arsenal completo da CGINF.
+-   **Método:** Automação sempre que possível.
+-   **Cultura de Estudo:** Reservo horas diárias para cursos e desenvolvimento.
+
+![](https://usagif.com/wp-content/uploads/gif-funny-work-48.gif){width="450"}
+
+# Perspectiva Pessoal no Trabalho (15 min) {background-color="#27ae60"}
+
+## O Coração na COEST 🚀
+
+-   **O que me anima:** O potencial de entregar valor real agora com a COEST.
+-   **O Encanto do Observatório:** É o palco perfeito para mostrar o trabalho duro da CGINF.
+
+------------------------------------------------------------------------
+
+## Desafios e Futuro
+
+-   **O Desafio:** Participamos de tantas etapas da DIGID que às vezes o foco principal foge (o famoso "muito cacique para pouco índio").
+-   **Evolução:** Equipe maior e multidisciplinar!
+-   **Meta:** Quero desenvolver ainda mais nossa **comunicação** para brilharmos no observatório.
+
+![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJueGZueXF4ZzRnd3B6eHh4eHh4eHh4eHh4eHh4eHh4eHh4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/d3mlE7uhX8KFgEmY/giphy.gif){width="300"}
+
+# Dimensão Pessoal (10 min) {background-color="#8e44ad"}
+
+## Fora da CGINF... 🏃‍♂️
+
+::: {.columns}
+
+::: {.column width="50%"}
+- **Corrida:** Minha terapia 🏃‍♂️  
+- **Pai de Pet:** 🐾  
+- **GALO:** O maior de Minas! 🐓  
+![](img/IMG_0014.png){.fragment fig-align="center" width="80%"}
+
+:::
+
+::: {.column width="50%"}
+![](img/CC67E764-0309-4792-85DD-51C87AC0E2F0.png){.fragment fig-align="center" width="80%"}
+:::
+
+:::
+
+
+
+
+------------------------------------------------------------------------
+
+## Curiosidades & Planos  {incremental=false}
+
+-   **Próxima Meta:** Maratona em Maio! 🏁 (Treinos terças e quintas, não me chamem para reunião cedo rs).
+-   **Experiência Marcante:** Fiz um **Safari na África do Sul**. Se você tiver a chance, VÁ! É transformador.
+
+![](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3FoM3pqZDR5c3BqdGJlZHJtbjZ6d3ZyOTVnbTdjYTRoc3Zmd3BjeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KBYyUGgDEsILK/giphy.gif){width="450"}
+
+# Encerramento & Perguntas {background-color="#bdc3c7"}
+
+## Obrigado, time! {incremental=false}
+
+ Alguma pergunta sobre o R?
+ Alguma dica para a maratona?
+ Ou sobre o safari?
+ Ou do Galo (que é o melhor time, claro)?
+
+**O espaço é de vocês!** 🎤 
+
+![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3NwbzB0b2Rwd3A0cndtNmY5dm04b2JqaWhwbmp5OWxxNTZ2dHQ0YiZscyZjbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/uWlpPGquhGZNFzY90z/giphy.gif){fig-align="center" width="45%"}
+
+
+
