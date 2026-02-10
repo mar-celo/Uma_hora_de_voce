@@ -22,7 +22,7 @@ format:
 Minha trajetória:
 
 -   **PMMG:** Onde a disciplina começou.
--   **INSS:** Lidando com grandes volumes.
+-   **INSS:** Lidando com grandes volumes de dados
 -   **CGINT:** Aprofundando na inteligência.
 -   **CGINF:** Onde a ciência de dados se tornou meu dia a dia.
 :::
